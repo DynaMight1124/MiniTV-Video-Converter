@@ -21,4 +21,6 @@ Theres a few options too, video options depending on the screen you're using and
 <img width="748" height="1102" alt="image" src="https://github.com/user-attachments/assets/a694bffc-3210-456c-9830-1891c5622026" />
 
 
-If you do make any adjustments to the python script and want to convert to an exe. Heres the commandline I used: pyinstaller --onefile --windowed --add-data "ffmpeg.exe;." MiniTV-Converter.py (you need Pyinstaller installed via pip install pyinstaller)
+If you do make any adjustments to the python script and want to convert to an exe. Heres the commandline I used: pyinstaller --onefile --windowed --add-data "ffmpeg.exe;." MiniTV-Converter.py 
+
+You need Pyinstaller installed via pip install pyinstaller, also note that Python 3.14 has a bug so wont start, 3.13 works fine. I used command: py -3.13 -m PyInstaller --onefile --windowed --add-data "ffmpeg.exe;." MiniTV-Converter.py
